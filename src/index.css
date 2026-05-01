@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1e3a8a;
+  --color-accent: #fbbf24;
+  --font-poppins: "Poppins", sans-serif;
+}
+
+html {
+  font-size: 18px; /* Memperbesar ukuran default (sebelumnya 16px) */
+}
+
+@media (min-width: 1024px) {
+  html {
+    font-size: 21px; /* Memperbesar lagi di layar laptop/desktop (zoom ~130%) */
+  }
+}
+
+body {
+  font-family: var(--font-poppins);
+  background-color: white;
+  color: #111827;
+}
